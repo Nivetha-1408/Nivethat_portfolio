@@ -106,3 +106,74 @@ dialog{margin:auto;border:0;
     max-width:94vw;cursor:zoom-out}
 dialog img{max-height:86vh}
 dialog::backdrop{background:#000c}
+
+/* Patent Achievement */
+.patent-card {
+    max-width: 750px;
+    padding: 2rem;
+    background: var(--soft-bg);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.patent-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--blue);
+}
+
+.patent-label {
+    display: inline-block;
+    padding: .45rem .9rem;
+    margin-bottom: 1.25rem;
+    background: var(--bg);
+    color: var(--blue);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    font-size: .85rem;
+    font-weight: 600;
+}
+
+.patent-card h3 {
+    font-size: 1.6rem;
+    margin-bottom: .5rem;
+}
+
+.patent-card h4 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.patent-card p {
+    color: var(--soft);
+    margin: .75rem 0;
+}
+
+.patent-info {
+    margin: 1.5rem 0;
+    padding: 1.25rem;
+    background: var(--bg);
+    border-radius: 8px;
+}
+
+.patent-info p {
+    font-size: .9rem;
+    margin: .5rem 0;
+}
+
+.patent-info strong {
+    color: var(--ink);
+}
+
+.patent-team {
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
+}
+
+@media(max-width:36rem) {
+    .patent-card {
+        padding: 1.25rem;
+    }
+}
+
